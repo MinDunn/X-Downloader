@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-Downloader | Tải Video Đa Nền Tảng</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="glass animate-fade-in">
+            <h1 class="gradient-text">X-Downloader</h1>
+            <p>Tải video TikTok, YouTube, Instagram không logo, chất lượng cao</p>
+        </header>
+
+        <section class="search-section glass animate-slide-up">
+            <div class="input-group">
+                <input type="text" id="video-url" placeholder="Dán link video vào đây (TikTok, YouTube, FB, IG...)" autocomplete="off">
+                <button id="fetch-btn">Phân tích</button>
+            </div>
+            <div id="loading" class="hidden">
+                <div class="spinner"></div>
+                <p>Đang xử lý dữ liệu...</p>
+            </div>
+        </section>
+
+        <section id="result-section" class="result-container hidden">
+            <div class="video-card glass animate-scale-in">
+                <div class="video-preview">
+                    <img id="video-thumbnail" src="" alt="Thumbnail">
+                    <div class="video-info">
+                        <h2 id="video-title"></h2>
+                        <p id="video-author"></p>
+                    </div>
+                </div>
+                <div class="download-options">
+                    <h3>Chọn chất lượng tải xuống:</h3>
+                    <div id="format-list" class="format-grid">
+                        <!-- Formats will be injected here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="animate-fade-in">
+            <p>&copy; 2026 X-Downloader • Powered by Antigravity</p>
+        </footer>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
