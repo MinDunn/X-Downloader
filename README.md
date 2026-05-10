@@ -2,7 +2,7 @@
 
 X-Downloader là một ứng dụng web cao cấp với giao diện Glassmorphism hiện đại, cho phép tải video từ TikTok (không logo), YouTube (lên đến 4K), Instagram, Facebook và hơn 1000 nền tảng khác với chất lượng tốt nhất.
 
-![Demo Screen](https://via.placeholder.com/800x450?text=X-Downloader+Premium+UI)
+![Demo Screen](./screenshot.png)
 
 ## ✨ Tính năng nổi bật
 - **Hỗ trợ đa nền tảng**: TikTok (không watermark), YouTube (lên đến 4K), Instagram, Facebook, và nhiều hơn nữa.
